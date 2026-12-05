@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-05T11:56:44Z",
+  "environment": {
+    "python_version": "3.13.14",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "database": "SQLite (single file, WAL off, default settings)"
+  },
+  "dataset_size": 100000,
+  "throughput_events_per_sec": 428.83,
+  "latency_ms": {
+    "avg": 2.3317,
+    "p50": 2.1772,
+    "p95": 2.9733,
+    "p99": 3.5826,
+    "max": 107.1334
+  },
+  "degradation_check": {
+    "first_half_avg_ms": 2.3195,
+    "second_half_avg_ms": 2.3439,
+    "note": "Compares mean per-event latency in the first vs second half of the run to surface throughput degradation as tables grow (all session-scoped queries are indexed on session_id, so no degradation is expected across distinct sessions)."
+  },
+  "duplicate_event_handling": {
+    "sample_size": 500,
+    "replay_wall_seconds": 0.153,
+    "replay_throughput_events_per_sec": 3258.74,
+    "all_decision_counts_equal_one": true
+  },
+  "concurrent_ingestion": {
+    "dataset_size": 1000,
+    "workers": 8,
+    "wall_seconds": 0.433,
+    "throughput_events_per_sec": 2307.12,
+    "decisions_recorded": 1000,
+    "no_lost_or_duplicated_writes": true,
+    "note": "SQLite serializes writers at the database-file level, so this measures correctness under concurrent submission, not true write parallelism."
+  },
+  "malformed_event_handling": {
+    "attempted": 200,
+    "rejected_by_schema_validation": 200,
+    "all_rejected": true
+  },
+  "large_conversation_handling": {
+    "conversations": 20,
+    "turns_per_conversation": 300,
+    "latency_ms": {
+      "avg": 43.9295,
+      "max": 45.2402
+    }
+  },
+  "total_benchmark_wall_seconds": 236.44,
+  "limitations": [
+    "SQLite is a single-writer database; throughput reported here is single-process, single-file-handle throughput, not a distributed-system ceiling.",
+    "This is a synthetic, locally-generated dataset (src/simulation/generator.py), not production voice-agent traffic; absolute numbers will differ under real traffic shape, text length distribution, and hardware.",
+    "No network, serialization, or audio-transcription cost is included -- this measures the verification/scoring/enforcement/audit pipeline only, from an already-parsed event."
+  ]
+}
