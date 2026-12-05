@@ -5,9 +5,10 @@
 **Roll Number:** 23BCB0120
 **Problem:** Problem 4 — AI Voice Agent Safety & Invariant Verification
 **GitHub Repository:** https://github.com/kushagra-d/yubi-challenge
-**Target Commit Hash:** [PENDING — filled in after the final implementation
-commit; see repository `main` branch, commit titled "Add VoxSentinel:
-multi-layer voice agent safety verification platform"]
+**Target Commit Hash:** `a0e17d013cf2f6f7038b5637ab22922ad010ebaf` — the
+implementation commit carrying the complete application. (This line is
+updated in an immediately following doc-only commit, since a commit
+cannot contain its own hash.)
 
 ## 1. Problem Definition
 
