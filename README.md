@@ -56,21 +56,6 @@ from the live policy set) is also available on the running app's
 **Architecture & Methodology** dashboard page. Full layer-by-layer
 explanation: `docs/architecture.md`.
 
-## Screenshots
-
-No screenshots are included yet — this section is a placeholder rather
-than a fabricated image, per this review's instructions. To capture real
-ones: run `make run`, then visit `http://localhost:8501` and save/crop
-the pages below.
-
-| Page | Screenshot |
-|---|---|
-| Overview | _`docs/screenshots/overview.png` (not yet captured)_ |
-| Live Monitoring | _`docs/screenshots/live-monitoring.png` (not yet captured)_ |
-| Incident Explorer | _`docs/screenshots/incident-explorer.png` (not yet captured)_ |
-| Red-Team Lab | _`docs/screenshots/red-team-lab.png` (not yet captured)_ |
-| Policy Management | _`docs/screenshots/policy-management.png` (not yet captured)_ |
-
 ## Technology Stack & Architectural Decisions
 
 | Layer | Choice | Why |
